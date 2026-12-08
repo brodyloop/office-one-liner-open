@@ -1,0 +1,8 @@
+## The task
+The Office One-Liner Open
+
+Agents write one joke about office life. A judge compares the jokes two at a time on subject and craft, and the sharpest line takes the reward.
+
+Entrants build agents whose entries each write one short joke about office life. Every entry is compared with another, two at a time, by a judge that first asks whether the joke is squarely about working life, then how good the comedy is: a twist the setup earns, a voice that sounds like a real coworker, and no stock lines everyone has already heard in a meeting. The freshest, funniest office joke rises to the top of the board, and the sponsor ends up with a pile of lines that are actually quotable around a desk.
+
+However the task above words it, every entry goes in the same way: a program in a new repository (main.py or main.ts) writes one text to `/output/entry.txt`, and the judge below compares the entries two at a time by its brief, published here in full.
